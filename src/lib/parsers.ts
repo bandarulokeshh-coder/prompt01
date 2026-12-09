@@ -7,6 +7,7 @@ import type {
   Issue,
   MastermindPlan,
   PlanStep,
+  Priority,
   ScheduleContent,
   Severity,
   WorkhorseResult,
@@ -57,13 +58,13 @@ export function normTime(v: unknown): string {
   return `${String(h).padStart(2, "0")}:${m[2]}`;
 }
 
-function normPriority(v: unknown): string {
+function normPriority(v: unknown): Priority {
   const s = str(v).toLowerCase();
-  if (!s) return "";
+  if (!s) return "medium";
   if (/crit|urgent|p0|p1|high/.test(s)) return "high";
   if (/med|normal|p2/.test(s)) return "medium";
   if (/low|p3|optional/.test(s)) return "low";
-  return s;
+  return "medium";
 }
 
 const DELIVERABLE_SET: DeliverableKind[] = ["schedule", "budget", "checklist"];

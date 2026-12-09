@@ -53,13 +53,15 @@ export interface ScheduleSlot {
 export interface ScheduleContent {
   slots: ScheduleSlot[];
 }
+export type Priority = "high" | "medium" | "low";
+
 export interface ChecklistItem {
   task: string;
   owner: string;
   /** e.g. "T-7 days" */
   deadline: string;
   /** high | medium | low (kept as string so checks can flag bad values) */
-  priority: string;
+  priority: Priority;
 }
 export interface ChecklistContent {
   items: ChecklistItem[];

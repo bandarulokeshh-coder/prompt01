@@ -5,6 +5,7 @@ import type {
   Contents,
   DeliverableKind,
   EventInput,
+  Priority,
 } from "../types";
 import { EVENT_RULES } from "./rules";
 
@@ -34,7 +35,7 @@ const SETUP_RE = /set-?up|setup|arrival|load-?in|decor/i;
 const TEARDOWN_RE = /tear-?down|clean-?up|cleanup|pack-?up|wrap|dismantl|load-?out/i;
 const MEAL_RE = /lunch|dinner|meal|food|break|snack|tea|refreshment|cake|feast|buffet/i;
 const DEADLINE_RE = /^T\s*[-−]\s*\d+(\s*(d|day|days|h|hr|hrs|hour|hours|w|week|weeks))?$|^(event day|day of event|t-0)$/i;
-const PRIORITIES = ["high", "medium", "low"];
+const PRIORITIES: Priority[] = ["high", "medium", "low"];
 
 const REQUIRED_TOPICS: { id: string; label: string; re: RegExp }[] = [
   { id: "permissions", label: "permissions", re: /permission|permit|noc|licen[cs]e|approval|authori[sz]ation/i },
@@ -222,7 +223,7 @@ const CHECKS: CheckDef[] = [
         const miss: string[] = [];
         if (!it.owner.trim()) miss.push("owner");
         if (!it.deadline.trim()) miss.push("deadline");
-        if (!PRIORITIES.includes(it.priority.toLowerCase())) miss.push("priority");
+        if (!PRIORITIES.includes(it.priority.toLowerCase() as Priority)) miss.push("priority");
         if (miss.length) problems.push(`"${it.task}" has no ${miss.join("/")}`);
       }
       return problems.length ? fail(problems.slice(0, 3).join("; ") + ".") : pass();

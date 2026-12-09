@@ -1,6 +1,6 @@
 "use client";
 
-import { useMemo, useState } from "react";
+import { useMemo, useState, useCallback } from "react";
 import { inr, toMinutes } from "@/lib/checks";
 import { budgetDiff } from "@/lib/export";
 import type { FinalPlan } from "@/types";
@@ -272,14 +272,26 @@ function dueDays(deadline: string): number {
 export function ChecklistTab({ plan }: { plan: FinalPlan }) {
   const items = plan.deliverables.checklist.content.items;
   const [done, setDone] = useState<Set<number>>(new Set());
-  const toggle = (i: number) =>
+  const toggle = useCallback((i: number) => {
     setDone((prev) => {
       const n = new Set(prev);
       if (n.has(i)) n.delete(i);
       else n.add(i);
       return n;
     });
+  }, []);
   const pct = items.length ? Math.round((done.size / items.length) * 100) : 0;
+
+  const grouped = useMemo(() => {
+    const priorityOrder = ["high", "medium", "low"] as const;
+    return priorityOrder.map((p) => {
+      const group = items
+        .map((it, i) => ({ it, i }))
+        .filter(({ it }) => (it.priority.toLowerCase() in PRIORITY_META ? it.priority.toLowerCase() : "medium") === p)
+        .sort((a, b) => dueDays(b.it.deadline) - dueDays(a.it.deadline));
+      return { priority: p, group };
+    }).filter(({ group }) => group.length > 0);
+  }, [items]);
 
   return (
     <div>
@@ -296,15 +308,10 @@ export function ChecklistTab({ plan }: { plan: FinalPlan }) {
         </div>
       </div>
       <div className="space-y-5">
-        {(["high", "medium", "low"] as const).map((p) => {
-          const group = items
-            .map((it, i) => ({ it, i }))
-            .filter(({ it }) => (it.priority.toLowerCase() in PRIORITY_META ? it.priority.toLowerCase() : "medium") === p)
-            .sort((a, b) => dueDays(b.it.deadline) - dueDays(a.it.deadline));
-          if (!group.length) return null;
-          const meta = PRIORITY_META[p];
+        {grouped.map(({ priority, group }) => {
+          const meta = PRIORITY_META[priority];
           return (
-            <section key={p} aria-label={meta.label}>
+            <section key={priority} aria-label={meta.label}>
               <h3 className="mb-2 flex items-center gap-2 text-sm font-extrabold">
                 <span className={`h-2.5 w-2.5 rounded-full ${meta.dot}`} aria-hidden /> {meta.label}
                 <span className="text-xs font-semibold text-muted">({group.length})</span>

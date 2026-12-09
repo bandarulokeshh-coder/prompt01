@@ -1,9 +1,7 @@
 "use client";
 
 import { AnimatePresence, motion } from "framer-motion";
-import { useCallback, useEffect, useReducer, useRef, useState } from "react";
-import { AgentTrace } from "./AgentTrace";
-import { FinalPlanView } from "./FinalPlanView";
+import { useCallback, useEffect, useReducer, useRef, useState, Suspense, lazy } from "react";
 import { Hero } from "./Hero";
 import { PlanForm, localISODate, type FormValues } from "./PlanForm";
 import { ThemeToggle } from "./ThemeToggle";
@@ -11,6 +9,10 @@ import { ApiError, streamPlan } from "@/lib/client";
 import { minimumBudget } from "@/lib/rules";
 import { initialTrace, traceReducer, type TraceError } from "@/lib/trace";
 import type { AgentEvent } from "@/types";
+
+// Lazy-load heavy components to reduce initial bundle
+const AgentTrace = lazy(() => import("./AgentTrace").then((m) => ({ default: m.AgentTrace })));
+const FinalPlanView = lazy(() => import("./FinalPlanView").then((m) => ({ default: m.FinalPlanView })));
 
 const SAMPLE: Omit<FormValues, "date"> = { eventType: "college_fest", budget: 20000, guests: 300 };
 
@@ -201,13 +203,17 @@ export function PlannerApp() {
               <h2 className="mb-3 text-sm font-extrabold uppercase tracking-wider text-muted">How the Trio got here</h2>
             )}
             <div className={done ? "lg:sticky lg:top-4 lg:max-h-[calc(100vh-2rem)] lg:overflow-y-auto lg:pr-2" : ""}>
-              <AgentTrace state={state} />
+              <Suspense fallback={<div className="skeleton h-64" aria-hidden />}>
+                <AgentTrace state={state} />
+              </Suspense>
             </div>
           </div>
           <div className={`min-w-0 ${done ? "order-1 lg:order-2" : ""}`}>
             <AnimatePresence mode="wait">
               {state.final ? (
-                <FinalPlanView key="final" plan={state.final} onReset={reset} />
+                <Suspense fallback={<div className="skeleton h-96" aria-hidden />}>
+                  <FinalPlanView key="final" plan={state.final} onReset={reset} />
+                </Suspense>
               ) : running ? (
                 <motion.div key="skeleton" exit={{ opacity: 0 }} className="hidden space-y-3 lg:block" aria-hidden>
                   <div className="skeleton h-20" />

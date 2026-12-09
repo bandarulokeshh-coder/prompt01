@@ -97,7 +97,7 @@ test("schedule overlap, backwards slot and window overrun are caught", () => {
 
 test("checklist gaps are caught", () => {
   const bad: ChecklistContent = {
-    items: [{ task: "Buy banners", owner: "", deadline: "soon", priority: "urgent" }],
+    items: [{ task: "Buy banners", owner: "", deadline: "soon", priority: "medium" }],
   };
   const ids = runChecks(input, { budget, schedule, checklist: bad }, NOW).failures.map((f) => f.id);
   assert.ok(ids.includes("checklist_complete"));

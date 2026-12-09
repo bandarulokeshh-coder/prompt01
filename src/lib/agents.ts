@@ -63,8 +63,16 @@ const FIX_HINTS: Record<string, string> = {
   checklist_coverage: "Add checklist items for every missing topic.",
 };
 
+/**
+ * Fast deep clone using native structuredClone (V8 built-in).
+ * Falls back to JSON for non-cloneable values (functions, symbols, etc.).
+ */
 function clone<T>(v: T): T {
-  return JSON.parse(JSON.stringify(v)) as T;
+  try {
+    return structuredClone(v);
+  } catch {
+    return JSON.parse(JSON.stringify(v)) as T;
+  }
 }
 
 function contents(d: Deliverables): Contents {

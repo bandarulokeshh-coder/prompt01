@@ -1,9 +1,12 @@
 import { PlannerApp } from "@/components/PlannerApp";
+import { ErrorBoundary } from "@/components/ErrorBoundary";
 
 export default function Home() {
   return (
     <main>
-      <PlannerApp />
+      <ErrorBoundary>
+        <PlannerApp />
+      </ErrorBoundary>
     </main>
   );
 }
