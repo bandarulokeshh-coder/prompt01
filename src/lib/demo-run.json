@@ -1,0 +1,2240 @@
+{
+ "recordedFor": {
+  "eventType": "college_fest",
+  "date": "2099-01-01",
+  "budget": 20000,
+  "guests": 300
+ },
+ "events": [
+  {
+   "delay": 2600,
+   "event": {
+    "type": "mastermind_plan",
+    "plan": {
+     "event_summary": "A one-day college fest for 300 students on a tight ₹20,000 budget (about ₹67 per head). The big challenge is paying for sound, security and safety without overspending on food.",
+     "key_risks": [
+      "Only ₹67 per guest: food and decor can quietly eat the whole budget",
+      "Noise curfew and permissions for the sound system",
+      "300-person crowd flow at the gate and the main stage",
+      "Power cut or rain during the outdoor stage events"
+     ],
+     "steps": [
+      {
+       "id": "S1",
+       "task": "Split the budget across must-haves first (sound, security, safety), then nice-to-haves",
+       "deliverable": "budget",
+       "constraints": [
+        "Total must equal ₹20,000 exactly",
+        "Keep a 5–10% contingency",
+        "Food capped at light refreshments for 300"
+       ]
+      },
+      {
+       "id": "S2",
+       "task": "Price sponsor-dependent items conservatively so a missing sponsor doesn't break the plan",
+       "deliverable": "budget",
+       "constraints": [
+        "Assume ₹0 sponsor income",
+        "Prizes and certificates scale with participants"
+       ]
+      },
+      {
+       "id": "S3",
+       "task": "Build the day timeline from setup to teardown inside the venue window",
+       "deliverable": "schedule",
+       "constraints": [
+        "Venue window 08:00–20:00",
+        "No overlapping slots",
+        "Lunch break for 300 people ≥ 45 min"
+       ]
+      },
+      {
+       "id": "S4",
+       "task": "Place sponsor showcase and inauguration where attendance is highest",
+       "deliverable": "schedule",
+       "constraints": [
+        "Sponsor slot must not clash with competitions",
+        "Sound-heavy events end before the noise curfew"
+       ]
+      },
+      {
+       "id": "S5",
+       "task": "List permissions, vendor confirmations and payments with lead times",
+       "deliverable": "checklist",
+       "constraints": [
+        "College admin + police/noise permission",
+        "Advance payments tracked with owners"
+       ]
+      },
+      {
+       "id": "S6",
+       "task": "Cover safety: first aid, power backup, security and crowd control",
+       "deliverable": "checklist",
+       "constraints": [
+        "Every item has owner, deadline and priority",
+        "Include rain plan"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "delay": 500,
+   "event": {
+    "type": "workhorse_start",
+    "round": 1,
+    "deliverable": "budget",
+    "mode": "draft",
+    "issueCount": 0
+   }
+  },
+  {
+   "delay": 180,
+   "event": {
+    "type": "workhorse_start",
+    "round": 1,
+    "deliverable": "schedule",
+    "mode": "draft",
+    "issueCount": 0
+   }
+  },
+  {
+   "delay": 180,
+   "event": {
+    "type": "workhorse_start",
+    "round": 1,
+    "deliverable": "checklist",
+    "mode": "draft",
+    "issueCount": 0
+   }
+  },
+  {
+   "delay": 4200,
+   "event": {
+    "type": "workhorse_done",
+    "round": 1,
+    "deliverable": "schedule",
+    "mode": "draft",
+    "version": 1,
+    "result": {
+     "deliverable": "schedule",
+     "content": {
+      "slots": [
+       {
+        "start": "08:00",
+        "end": "09:30",
+        "activity": "Venue setup & sound check",
+        "owner": "Logistics lead"
+       },
+       {
+        "start": "09:30",
+        "end": "10:00",
+        "activity": "Registration & gate opens",
+        "owner": "Registration lead"
+       },
+       {
+        "start": "10:00",
+        "end": "10:45",
+        "activity": "Inauguration & welcome",
+        "owner": "Faculty coordinator"
+       },
+       {
+        "start": "10:45",
+        "end": "12:30",
+        "activity": "Tech quiz & coding rounds",
+        "owner": "Events team"
+       },
+       {
+        "start": "12:00",
+        "end": "13:00",
+        "activity": "Sponsor showcase",
+        "owner": "Sponsorship lead"
+       },
+       {
+        "start": "13:00",
+        "end": "14:00",
+        "activity": "Lunch break",
+        "owner": "Catering lead"
+       },
+       {
+        "start": "14:00",
+        "end": "16:00",
+        "activity": "Cultural performances",
+        "owner": "Cultural head"
+       },
+       {
+        "start": "16:00",
+        "end": "17:00",
+        "activity": "Finals",
+        "owner": "Events team"
+       },
+       {
+        "start": "17:00",
+        "end": "17:30",
+        "activity": "Prize distribution",
+        "owner": "Faculty coordinator"
+       },
+       {
+        "start": "17:30",
+        "end": "18:30",
+        "activity": "Valedictory & closing",
+        "owner": "Organising lead"
+       },
+       {
+        "start": "18:30",
+        "end": "20:30",
+        "activity": "Teardown & cleanup",
+        "owner": "Logistics lead"
+       }
+      ]
+     },
+     "assumptions": [
+      "Single-day event",
+      "Venue available 08:00–20:00",
+      "Lunch served on campus"
+     ],
+     "revision_notes": "First draft."
+    }
+   }
+  },
+  {
+   "delay": 1300,
+   "event": {
+    "type": "workhorse_done",
+    "round": 1,
+    "deliverable": "budget",
+    "mode": "draft",
+    "version": 1,
+    "result": {
+     "deliverable": "budget",
+     "content": {
+      "total": 20000,
+      "items": [
+       {
+        "category": "Sound system & mics",
+        "amount": 4500,
+        "reason": "PA system, 2 wireless mics and a technician for 10 hours"
+       },
+       {
+        "category": "Stage, tent & decor",
+        "amount": 3800,
+        "reason": "Basic stage, 2 tents for registration and sponsor desks, banners"
+       },
+       {
+        "category": "Food & refreshments",
+        "amount": 5500,
+        "reason": "Water and snacks for 300 guests, about ₹18 each"
+       },
+       {
+        "category": "Security & crowd control",
+        "amount": 2000,
+        "reason": "2 hired guards plus volunteer vests"
+       },
+       {
+        "category": "Printing & signage",
+        "amount": 1700,
+        "reason": "Passes, posters, directional signs"
+       },
+       {
+        "category": "Prizes & certificates",
+        "amount": 2200,
+        "reason": "Winner prizes for 6 events and participation certificates"
+       },
+       {
+        "category": "Permissions & fees",
+        "amount": 1000,
+        "reason": "Police and noise permissions, college facility fee"
+       },
+       {
+        "category": "Marketing & misc",
+        "amount": 800,
+        "reason": "Social media promotion and small purchases"
+       }
+      ]
+     },
+     "assumptions": [
+      "No sponsor income assumed",
+      "Venue is provided free by the college",
+      "Volunteers are unpaid"
+     ],
+     "revision_notes": "First draft."
+    }
+   }
+  },
+  {
+   "delay": 1500,
+   "event": {
+    "type": "workhorse_done",
+    "round": 1,
+    "deliverable": "checklist",
+    "mode": "draft",
+    "version": 1,
+    "result": {
+     "deliverable": "checklist",
+     "content": {
+      "items": [
+       {
+        "task": "Get written permission from the college administration",
+        "owner": "Faculty coordinator",
+        "deadline": "T-21 days",
+        "priority": "high"
+       },
+       {
+        "task": "Apply for police and noise permission for the sound system",
+        "owner": "Organising lead",
+        "deadline": "T-14 days",
+        "priority": "high"
+       },
+       {
+        "task": "Book sound and stage vendor and pay the advance",
+        "owner": "Logistics lead",
+        "deadline": "T-14 days",
+        "priority": "high"
+       },
+       {
+        "task": "Open registrations and share QR entry passes",
+        "owner": "Registration lead",
+        "deadline": "T-10 days",
+        "priority": "medium"
+       },
+       {
+        "task": "Sign up sponsors and agree on banner placement",
+        "owner": "Sponsorship lead",
+        "deadline": "T-10 days",
+        "priority": "medium"
+       },
+       {
+        "task": "Recruit and brief 30 volunteers",
+        "owner": "Volunteer lead",
+        "deadline": "T-5 days",
+        "priority": "high"
+       },
+       {
+        "task": "Print passes, signage and certificates",
+        "owner": "Design lead",
+        "deadline": "T-5 days",
+        "priority": "medium"
+       },
+       {
+        "task": "Reconfirm sound, tent and refreshment vendors in writing",
+        "owner": "Logistics lead",
+        "deadline": "T-3 days",
+        "priority": "high"
+       },
+       {
+        "task": "Run a full sound and mic check",
+        "owner": "Technical lead",
+        "deadline": "T-1 days",
+        "priority": "high"
+       },
+       {
+        "task": "Brief security guards on gate flow and crowd control",
+        "owner": "Security lead",
+        "deadline": "T-1 days",
+        "priority": "high"
+       },
+       {
+        "task": "Settle final vendor payments",
+        "owner": "Treasurer",
+        "deadline": "T-0 days",
+        "priority": "high"
+       },
+       {
+        "task": "Clean up venue and dispose of waste",
+        "owner": "Logistics lead",
+        "deadline": "T-0 days",
+        "priority": "medium"
+       },
+       {
+        "task": "Collect sponsor banners",
+        "owner": "",
+        "deadline": "T-4 days",
+        "priority": "medium"
+       }
+      ]
+     },
+     "assumptions": [
+      "Organising committee of ~30 volunteers",
+      "College admin approval takes ~3 weeks"
+     ],
+     "revision_notes": "First draft."
+    }
+   }
+  },
+  {
+   "delay": 800,
+   "event": {
+    "type": "checks_result",
+    "round": 1,
+    "result": {
+     "passed": false,
+     "failures": [
+      {
+       "id": "budget_sum",
+       "name": "Budget line items add up to the total",
+       "deliverable": "budget",
+       "message": "Line items add up to ₹21,500 but the total is ₹20,000 — over by ₹1,500."
+      },
+      {
+       "id": "budget_contingency",
+       "name": "Contingency of 5–10% is present",
+       "deliverable": "budget",
+       "message": "No contingency line item. Add a 5–10% buffer for surprises."
+      },
+      {
+       "id": "schedule_no_overlap",
+       "name": "No two schedule slots overlap",
+       "deliverable": "schedule",
+       "message": "\"Tech quiz & coding rounds\" (10:45–12:30) overlaps \"Sponsor showcase\" (12:00–13:00)."
+      },
+      {
+       "id": "schedule_in_window",
+       "name": "Schedule ends before the venue window closes",
+       "deliverable": "schedule",
+       "message": "\"Teardown & cleanup\" ends at 20:30, after the venue window closes at 20:00."
+      },
+      {
+       "id": "checklist_complete",
+       "name": "Every checklist item has owner, deadline and priority",
+       "deliverable": "checklist",
+       "message": "\"Collect sponsor banners\" has no owner."
+      },
+      {
+       "id": "checklist_coverage",
+       "name": "Checklist covers permissions, power, first aid, payments, vendors, cleanup",
+       "deliverable": "checklist",
+       "message": "No checklist item covers: power backup, first aid."
+      }
+     ],
+     "results": [
+      {
+       "id": "budget_sum",
+       "name": "Budget line items add up to the total",
+       "deliverable": "budget",
+       "passed": false,
+       "detail": "Line items add up to ₹21,500 but the total is ₹20,000 — over by ₹1,500."
+      },
+      {
+       "id": "budget_matches_input",
+       "name": "Budget total equals the budget you entered",
+       "deliverable": "budget",
+       "passed": true
+      },
+      {
+       "id": "budget_positive",
+       "name": "Every budget amount is positive",
+       "deliverable": "budget",
+       "passed": true
+      },
+      {
+       "id": "budget_contingency",
+       "name": "Contingency of 5–10% is present",
+       "deliverable": "budget",
+       "passed": false,
+       "detail": "No contingency line item. Add a 5–10% buffer for surprises."
+      },
+      {
+       "id": "budget_per_guest",
+       "name": "Cost per guest is realistic for this event type",
+       "deliverable": "budget",
+       "passed": true
+      },
+      {
+       "id": "schedule_valid_times",
+       "name": "Every schedule slot has valid, forward-moving times",
+       "deliverable": "schedule",
+       "passed": true
+      },
+      {
+       "id": "schedule_no_overlap",
+       "name": "No two schedule slots overlap",
+       "deliverable": "schedule",
+       "passed": false,
+       "detail": "\"Tech quiz & coding rounds\" (10:45–12:30) overlaps \"Sponsor showcase\" (12:00–13:00)."
+      },
+      {
+       "id": "schedule_in_window",
+       "name": "Schedule ends before the venue window closes",
+       "deliverable": "schedule",
+       "passed": false,
+       "detail": "\"Teardown & cleanup\" ends at 20:30, after the venue window closes at 20:00."
+      },
+      {
+       "id": "schedule_buffers",
+       "name": "Setup and teardown buffers exist",
+       "deliverable": "schedule",
+       "passed": true
+      },
+      {
+       "id": "schedule_breaks",
+       "name": "Long events include meal or break slots",
+       "deliverable": "schedule",
+       "passed": true
+      },
+      {
+       "id": "checklist_complete",
+       "name": "Every checklist item has owner, deadline and priority",
+       "deliverable": "checklist",
+       "passed": false,
+       "detail": "\"Collect sponsor banners\" has no owner."
+      },
+      {
+       "id": "checklist_deadlines",
+       "name": "Checklist deadlines use the T-minus format",
+       "deliverable": "checklist",
+       "passed": true
+      },
+      {
+       "id": "checklist_coverage",
+       "name": "Checklist covers permissions, power, first aid, payments, vendors, cleanup",
+       "deliverable": "checklist",
+       "passed": false,
+       "detail": "No checklist item covers: power backup, first aid."
+      },
+      {
+       "id": "date_not_past",
+       "name": "Event date is not in the past",
+       "deliverable": "general",
+       "passed": true
+      }
+     ],
+     "total": 14,
+     "passedCount": 8
+    }
+   }
+  },
+  {
+   "delay": 4600,
+   "event": {
+    "type": "advocate_review",
+    "round": 1,
+    "review": {
+     "approved": false,
+     "score": 4,
+     "verdict": "Six cracks in the foundation. Nobody is walking into this fest until they're fixed.",
+     "issues": [
+      {
+       "severity": "high",
+       "deliverable": "budget",
+       "where": "Budget › total",
+       "problem": "Line items add up to ₹21,500 but the total is ₹20,000: over by ₹1,500.",
+       "fix": "Cut ₹1,500 across sound, stage, food and prizes so the lines sum to exactly ₹20,000.",
+       "check_id": "budget_sum",
+       "source": "advocate"
+      },
+      {
+       "severity": "high",
+       "deliverable": "budget",
+       "where": "Budget › contingency",
+       "problem": "There is no contingency line. One no-show vendor or a rain-day tent upgrade would blow the budget.",
+       "fix": "Add a 7.5% contingency (₹1,500) and shrink the other lines to fund it.",
+       "check_id": "budget_contingency",
+       "source": "advocate"
+      },
+      {
+       "severity": "high",
+       "deliverable": "schedule",
+       "where": "Schedule › 12:00 Sponsor showcase",
+       "problem": "Sponsor showcase (12:00–13:00) overlaps the Tech quiz & coding rounds (10:45–12:30). Sponsors would be talking to an empty room.",
+       "fix": "Move the showcase to 12:30–13:00, right before lunch when the crowd is largest.",
+       "check_id": "schedule_no_overlap",
+       "source": "advocate"
+      },
+      {
+       "severity": "high",
+       "deliverable": "schedule",
+       "where": "Schedule › Teardown & cleanup",
+       "problem": "Teardown runs to 20:30 but the venue window closes at 20:00 — you'd be fined or locked out.",
+       "fix": "Shorten valedictory and teardown so everything finishes by 19:45.",
+       "check_id": "schedule_in_window",
+       "source": "advocate"
+      },
+      {
+       "severity": "high",
+       "deliverable": "checklist",
+       "where": "Checklist › safety coverage",
+       "problem": "No item covers power backup or first aid. For 300 people outdoors, one power cut or fainting case becomes a crisis.",
+       "fix": "Add a generator/power backup item and a first aid desk item with owners and deadlines.",
+       "check_id": "checklist_coverage",
+       "source": "advocate"
+      },
+      {
+       "severity": "medium",
+       "deliverable": "checklist",
+       "where": "Checklist › Collect sponsor banners",
+       "problem": "This task has no owner, so nobody will do it.",
+       "fix": "Assign the Sponsorship lead.",
+       "check_id": "checklist_complete",
+       "source": "advocate"
+      }
+     ],
+     "risks": [
+      "Outdoor stage is exposed to rain",
+      "Single entry gate may bottleneck 300 people at 09:30"
+     ]
+    }
+   }
+  },
+  {
+   "delay": 1100,
+   "event": {
+    "type": "revision_start",
+    "round": 2,
+    "issues": [
+     {
+      "severity": "high",
+      "deliverable": "budget",
+      "where": "Budget › total",
+      "problem": "Line items add up to ₹21,500 but the total is ₹20,000: over by ₹1,500.",
+      "fix": "Cut ₹1,500 across sound, stage, food and prizes so the lines sum to exactly ₹20,000.",
+      "check_id": "budget_sum",
+      "source": "advocate"
+     },
+     {
+      "severity": "high",
+      "deliverable": "budget",
+      "where": "Budget › contingency",
+      "problem": "There is no contingency line. One no-show vendor or a rain-day tent upgrade would blow the budget.",
+      "fix": "Add a 7.5% contingency (₹1,500) and shrink the other lines to fund it.",
+      "check_id": "budget_contingency",
+      "source": "advocate"
+     },
+     {
+      "severity": "high",
+      "deliverable": "schedule",
+      "where": "Schedule › 12:00 Sponsor showcase",
+      "problem": "Sponsor showcase (12:00–13:00) overlaps the Tech quiz & coding rounds (10:45–12:30). Sponsors would be talking to an empty room.",
+      "fix": "Move the showcase to 12:30–13:00, right before lunch when the crowd is largest.",
+      "check_id": "schedule_no_overlap",
+      "source": "advocate"
+     },
+     {
+      "severity": "high",
+      "deliverable": "schedule",
+      "where": "Schedule › Teardown & cleanup",
+      "problem": "Teardown runs to 20:30 but the venue window closes at 20:00 — you'd be fined or locked out.",
+      "fix": "Shorten valedictory and teardown so everything finishes by 19:45.",
+      "check_id": "schedule_in_window",
+      "source": "advocate"
+     },
+     {
+      "severity": "high",
+      "deliverable": "checklist",
+      "where": "Checklist › safety coverage",
+      "problem": "No item covers power backup or first aid. For 300 people outdoors, one power cut or fainting case becomes a crisis.",
+      "fix": "Add a generator/power backup item and a first aid desk item with owners and deadlines.",
+      "check_id": "checklist_coverage",
+      "source": "advocate"
+     },
+     {
+      "severity": "medium",
+      "deliverable": "checklist",
+      "where": "Checklist › Collect sponsor banners",
+      "problem": "This task has no owner, so nobody will do it.",
+      "fix": "Assign the Sponsorship lead.",
+      "check_id": "checklist_complete",
+      "source": "advocate"
+     }
+    ]
+   }
+  },
+  {
+   "delay": 300,
+   "event": {
+    "type": "workhorse_start",
+    "round": 2,
+    "deliverable": "budget",
+    "mode": "fix",
+    "issueCount": 2
+   }
+  },
+  {
+   "delay": 150,
+   "event": {
+    "type": "workhorse_start",
+    "round": 2,
+    "deliverable": "schedule",
+    "mode": "fix",
+    "issueCount": 2
+   }
+  },
+  {
+   "delay": 150,
+   "event": {
+    "type": "workhorse_start",
+    "round": 2,
+    "deliverable": "checklist",
+    "mode": "fix",
+    "issueCount": 2
+   }
+  },
+  {
+   "delay": 3800,
+   "event": {
+    "type": "workhorse_done",
+    "round": 2,
+    "deliverable": "schedule",
+    "mode": "fix",
+    "version": 2,
+    "result": {
+     "deliverable": "schedule",
+     "content": {
+      "slots": [
+       {
+        "start": "08:00",
+        "end": "09:30",
+        "activity": "Venue setup & sound check",
+        "owner": "Logistics lead"
+       },
+       {
+        "start": "09:30",
+        "end": "10:00",
+        "activity": "Registration & gate opens",
+        "owner": "Registration lead"
+       },
+       {
+        "start": "10:00",
+        "end": "10:45",
+        "activity": "Inauguration & welcome",
+        "owner": "Faculty coordinator"
+       },
+       {
+        "start": "10:45",
+        "end": "12:30",
+        "activity": "Tech quiz & coding rounds",
+        "owner": "Events team"
+       },
+       {
+        "start": "12:30",
+        "end": "13:00",
+        "activity": "Sponsor showcase",
+        "owner": "Sponsorship lead"
+       },
+       {
+        "start": "13:00",
+        "end": "14:00",
+        "activity": "Lunch break",
+        "owner": "Catering lead"
+       },
+       {
+        "start": "14:00",
+        "end": "16:00",
+        "activity": "Cultural performances",
+        "owner": "Cultural head"
+       },
+       {
+        "start": "16:00",
+        "end": "17:00",
+        "activity": "Finals",
+        "owner": "Events team"
+       },
+       {
+        "start": "17:00",
+        "end": "17:30",
+        "activity": "Prize distribution",
+        "owner": "Faculty coordinator"
+       },
+       {
+        "start": "17:30",
+        "end": "18:15",
+        "activity": "Valedictory & closing",
+        "owner": "Organising lead"
+       },
+       {
+        "start": "18:15",
+        "end": "19:45",
+        "activity": "Teardown & cleanup",
+        "owner": "Logistics lead"
+       }
+      ]
+     },
+     "assumptions": [
+      "Single-day event",
+      "Venue available 08:00–20:00",
+      "Lunch served on campus"
+     ],
+     "revision_notes": "Moved Sponsor showcase to 12:30–13:00 (no clash with quiz rounds); shortened valedictory and teardown so everything ends by 19:45."
+    }
+   }
+  },
+  {
+   "delay": 1200,
+   "event": {
+    "type": "workhorse_done",
+    "round": 2,
+    "deliverable": "checklist",
+    "mode": "fix",
+    "version": 2,
+    "result": {
+     "deliverable": "checklist",
+     "content": {
+      "items": [
+       {
+        "task": "Get written permission from the college administration",
+        "owner": "Faculty coordinator",
+        "deadline": "T-21 days",
+        "priority": "high"
+       },
+       {
+        "task": "Apply for police and noise permission for the sound system",
+        "owner": "Organising lead",
+        "deadline": "T-14 days",
+        "priority": "high"
+       },
+       {
+        "task": "Book sound and stage vendor and pay the advance",
+        "owner": "Logistics lead",
+        "deadline": "T-14 days",
+        "priority": "high"
+       },
+       {
+        "task": "Open registrations and share QR entry passes",
+        "owner": "Registration lead",
+        "deadline": "T-10 days",
+        "priority": "medium"
+       },
+       {
+        "task": "Sign up sponsors and agree on banner placement",
+        "owner": "Sponsorship lead",
+        "deadline": "T-10 days",
+        "priority": "medium"
+       },
+       {
+        "task": "Recruit and brief 30 volunteers",
+        "owner": "Volunteer lead",
+        "deadline": "T-5 days",
+        "priority": "high"
+       },
+       {
+        "task": "Print passes, signage and certificates",
+        "owner": "Design lead",
+        "deadline": "T-5 days",
+        "priority": "medium"
+       },
+       {
+        "task": "Reconfirm sound, tent and refreshment vendors in writing",
+        "owner": "Logistics lead",
+        "deadline": "T-3 days",
+        "priority": "high"
+       },
+       {
+        "task": "Run a full sound and mic check",
+        "owner": "Technical lead",
+        "deadline": "T-1 days",
+        "priority": "high"
+       },
+       {
+        "task": "Brief security guards on gate flow and crowd control",
+        "owner": "Security lead",
+        "deadline": "T-1 days",
+        "priority": "high"
+       },
+       {
+        "task": "Settle final vendor payments",
+        "owner": "Treasurer",
+        "deadline": "T-0 days",
+        "priority": "high"
+       },
+       {
+        "task": "Clean up venue and dispose of waste",
+        "owner": "Logistics lead",
+        "deadline": "T-0 days",
+        "priority": "medium"
+       },
+       {
+        "task": "Collect sponsor banners",
+        "owner": "Sponsorship lead",
+        "deadline": "T-4 days",
+        "priority": "medium"
+       },
+       {
+        "task": "Arrange a diesel generator as power backup for stage and sound",
+        "owner": "Technical lead",
+        "deadline": "T-5 days",
+        "priority": "high"
+       },
+       {
+        "task": "Set up a first aid desk with kit and an on-call doctor's number",
+        "owner": "Medical volunteer lead",
+        "deadline": "T-3 days",
+        "priority": "high"
+       },
+       {
+        "task": "Decide the rain plan and announce the indoor fallback hall",
+        "owner": "Organising lead",
+        "deadline": "T-1 days",
+        "priority": "medium"
+       }
+      ]
+     },
+     "assumptions": [
+      "Organising committee of ~30 volunteers",
+      "College admin approval takes ~3 weeks"
+     ],
+     "revision_notes": "Assigned the sponsor-banner task; added power backup, first aid desk and rain plan items."
+    }
+   }
+  },
+  {
+   "delay": 1400,
+   "event": {
+    "type": "workhorse_done",
+    "round": 2,
+    "deliverable": "budget",
+    "mode": "fix",
+    "version": 2,
+    "result": {
+     "deliverable": "budget",
+     "content": {
+      "total": 20000,
+      "items": [
+       {
+        "category": "Sound system & mics",
+        "amount": 4000,
+        "reason": "PA system, 2 mics, technician; negotiated down by dropping the second speaker stack"
+       },
+       {
+        "category": "Stage, tent & decor",
+        "amount": 3200,
+        "reason": "Basic stage and 2 tents; banners reused from last year"
+       },
+       {
+        "category": "Food & refreshments",
+        "amount": 4300,
+        "reason": "Water plus light snacks for 300 guests, about ₹14 each"
+       },
+       {
+        "category": "Security & crowd control",
+        "amount": 2000,
+        "reason": "2 hired guards plus volunteer vests"
+       },
+       {
+        "category": "Printing & signage",
+        "amount": 1500,
+        "reason": "Passes, posters, directional signs"
+       },
+       {
+        "category": "Prizes & certificates",
+        "amount": 1800,
+        "reason": "Prizes for 6 events and e-certificates"
+       },
+       {
+        "category": "Permissions & fees",
+        "amount": 400,
+        "reason": "Police/noise permission and college facility fee"
+       },
+       {
+        "category": "Generator backup (fuel + rental)",
+        "amount": 800,
+        "reason": "Power backup for stage and sound"
+       },
+       {
+        "category": "First aid & safety kit",
+        "amount": 500,
+        "reason": "First aid kit, ORS, fire extinguisher check"
+       },
+       {
+        "category": "Contingency (7.5%)",
+        "amount": 1500,
+        "reason": "Buffer for no-shows, price changes and rain cover"
+       }
+      ]
+     },
+     "assumptions": [
+      "No sponsor income assumed",
+      "Venue is provided free by the college",
+      "Volunteers are unpaid"
+     ],
+     "revision_notes": "Trimmed sound, stage, food, printing and prizes by ₹1,500 + ₹1,500 contingency so the lines add up to exactly ₹20,000; added generator and first aid lines."
+    }
+   }
+  },
+  {
+   "delay": 800,
+   "event": {
+    "type": "checks_result",
+    "round": 2,
+    "result": {
+     "passed": true,
+     "failures": [],
+     "results": [
+      {
+       "id": "budget_sum",
+       "name": "Budget line items add up to the total",
+       "deliverable": "budget",
+       "passed": true
+      },
+      {
+       "id": "budget_matches_input",
+       "name": "Budget total equals the budget you entered",
+       "deliverable": "budget",
+       "passed": true
+      },
+      {
+       "id": "budget_positive",
+       "name": "Every budget amount is positive",
+       "deliverable": "budget",
+       "passed": true
+      },
+      {
+       "id": "budget_contingency",
+       "name": "Contingency of 5–10% is present",
+       "deliverable": "budget",
+       "passed": true
+      },
+      {
+       "id": "budget_per_guest",
+       "name": "Cost per guest is realistic for this event type",
+       "deliverable": "budget",
+       "passed": true
+      },
+      {
+       "id": "schedule_valid_times",
+       "name": "Every schedule slot has valid, forward-moving times",
+       "deliverable": "schedule",
+       "passed": true
+      },
+      {
+       "id": "schedule_no_overlap",
+       "name": "No two schedule slots overlap",
+       "deliverable": "schedule",
+       "passed": true
+      },
+      {
+       "id": "schedule_in_window",
+       "name": "Schedule ends before the venue window closes",
+       "deliverable": "schedule",
+       "passed": true
+      },
+      {
+       "id": "schedule_buffers",
+       "name": "Setup and teardown buffers exist",
+       "deliverable": "schedule",
+       "passed": true
+      },
+      {
+       "id": "schedule_breaks",
+       "name": "Long events include meal or break slots",
+       "deliverable": "schedule",
+       "passed": true
+      },
+      {
+       "id": "checklist_complete",
+       "name": "Every checklist item has owner, deadline and priority",
+       "deliverable": "checklist",
+       "passed": true
+      },
+      {
+       "id": "checklist_deadlines",
+       "name": "Checklist deadlines use the T-minus format",
+       "deliverable": "checklist",
+       "passed": true
+      },
+      {
+       "id": "checklist_coverage",
+       "name": "Checklist covers permissions, power, first aid, payments, vendors, cleanup",
+       "deliverable": "checklist",
+       "passed": true
+      },
+      {
+       "id": "date_not_past",
+       "name": "Event date is not in the past",
+       "deliverable": "general",
+       "passed": true
+      }
+     ],
+     "total": 14,
+     "passedCount": 14
+    }
+   }
+  },
+  {
+   "delay": 4000,
+   "event": {
+    "type": "advocate_review",
+    "round": 2,
+    "review": {
+     "approved": true,
+     "score": 9,
+     "verdict": "I came to break it and, annoyingly, it holds up. Approved.",
+     "issues": [],
+     "risks": [
+      "Food is only ~₹14 per head: keep it to water and light snacks and enforce the cap",
+      "Noise permission is the single point of failure: confirm it in writing by T-7 days",
+      "If sponsors pull out, prizes (₹1,800) are the first line to trim, not safety"
+     ]
+    }
+   }
+  },
+  {
+   "delay": 900,
+   "event": {
+    "type": "final_plan",
+    "plan": {
+     "input": {
+      "eventType": "college_fest",
+      "date": "2099-01-01",
+      "budget": 20000,
+      "guests": 300
+     },
+     "mode": "demo",
+     "plan": {
+      "event_summary": "A one-day college fest for 300 students on a tight ₹20,000 budget (about ₹67 per head). The big challenge is paying for sound, security and safety without overspending on food.",
+      "key_risks": [
+       "Only ₹67 per guest: food and decor can quietly eat the whole budget",
+       "Noise curfew and permissions for the sound system",
+       "300-person crowd flow at the gate and the main stage",
+       "Power cut or rain during the outdoor stage events"
+      ],
+      "steps": [
+       {
+        "id": "S1",
+        "task": "Split the budget across must-haves first (sound, security, safety), then nice-to-haves",
+        "deliverable": "budget",
+        "constraints": [
+         "Total must equal ₹20,000 exactly",
+         "Keep a 5–10% contingency",
+         "Food capped at light refreshments for 300"
+        ]
+       },
+       {
+        "id": "S2",
+        "task": "Price sponsor-dependent items conservatively so a missing sponsor doesn't break the plan",
+        "deliverable": "budget",
+        "constraints": [
+         "Assume ₹0 sponsor income",
+         "Prizes and certificates scale with participants"
+        ]
+       },
+       {
+        "id": "S3",
+        "task": "Build the day timeline from setup to teardown inside the venue window",
+        "deliverable": "schedule",
+        "constraints": [
+         "Venue window 08:00–20:00",
+         "No overlapping slots",
+         "Lunch break for 300 people ≥ 45 min"
+        ]
+       },
+       {
+        "id": "S4",
+        "task": "Place sponsor showcase and inauguration where attendance is highest",
+        "deliverable": "schedule",
+        "constraints": [
+         "Sponsor slot must not clash with competitions",
+         "Sound-heavy events end before the noise curfew"
+        ]
+       },
+       {
+        "id": "S5",
+        "task": "List permissions, vendor confirmations and payments with lead times",
+        "deliverable": "checklist",
+        "constraints": [
+         "College admin + police/noise permission",
+         "Advance payments tracked with owners"
+        ]
+       },
+       {
+        "id": "S6",
+        "task": "Cover safety: first aid, power backup, security and crowd control",
+        "deliverable": "checklist",
+        "constraints": [
+         "Every item has owner, deadline and priority",
+         "Include rain plan"
+        ]
+       }
+      ]
+     },
+     "window": {
+      "start": "08:00",
+      "end": "20:00"
+     },
+     "deliverables": {
+      "budget": {
+       "deliverable": "budget",
+       "content": {
+        "total": 20000,
+        "items": [
+         {
+          "category": "Sound system & mics",
+          "amount": 4000,
+          "reason": "PA system, 2 mics, technician; negotiated down by dropping the second speaker stack"
+         },
+         {
+          "category": "Stage, tent & decor",
+          "amount": 3200,
+          "reason": "Basic stage and 2 tents; banners reused from last year"
+         },
+         {
+          "category": "Food & refreshments",
+          "amount": 4300,
+          "reason": "Water plus light snacks for 300 guests, about ₹14 each"
+         },
+         {
+          "category": "Security & crowd control",
+          "amount": 2000,
+          "reason": "2 hired guards plus volunteer vests"
+         },
+         {
+          "category": "Printing & signage",
+          "amount": 1500,
+          "reason": "Passes, posters, directional signs"
+         },
+         {
+          "category": "Prizes & certificates",
+          "amount": 1800,
+          "reason": "Prizes for 6 events and e-certificates"
+         },
+         {
+          "category": "Permissions & fees",
+          "amount": 400,
+          "reason": "Police/noise permission and college facility fee"
+         },
+         {
+          "category": "Generator backup (fuel + rental)",
+          "amount": 800,
+          "reason": "Power backup for stage and sound"
+         },
+         {
+          "category": "First aid & safety kit",
+          "amount": 500,
+          "reason": "First aid kit, ORS, fire extinguisher check"
+         },
+         {
+          "category": "Contingency (7.5%)",
+          "amount": 1500,
+          "reason": "Buffer for no-shows, price changes and rain cover"
+         }
+        ]
+       },
+       "assumptions": [
+        "No sponsor income assumed",
+        "Venue is provided free by the college",
+        "Volunteers are unpaid"
+       ],
+       "revision_notes": "Trimmed sound, stage, food, printing and prizes by ₹1,500 + ₹1,500 contingency so the lines add up to exactly ₹20,000; added generator and first aid lines."
+      },
+      "schedule": {
+       "deliverable": "schedule",
+       "content": {
+        "slots": [
+         {
+          "start": "08:00",
+          "end": "09:30",
+          "activity": "Venue setup & sound check",
+          "owner": "Logistics lead"
+         },
+         {
+          "start": "09:30",
+          "end": "10:00",
+          "activity": "Registration & gate opens",
+          "owner": "Registration lead"
+         },
+         {
+          "start": "10:00",
+          "end": "10:45",
+          "activity": "Inauguration & welcome",
+          "owner": "Faculty coordinator"
+         },
+         {
+          "start": "10:45",
+          "end": "12:30",
+          "activity": "Tech quiz & coding rounds",
+          "owner": "Events team"
+         },
+         {
+          "start": "12:30",
+          "end": "13:00",
+          "activity": "Sponsor showcase",
+          "owner": "Sponsorship lead"
+         },
+         {
+          "start": "13:00",
+          "end": "14:00",
+          "activity": "Lunch break",
+          "owner": "Catering lead"
+         },
+         {
+          "start": "14:00",
+          "end": "16:00",
+          "activity": "Cultural performances",
+          "owner": "Cultural head"
+         },
+         {
+          "start": "16:00",
+          "end": "17:00",
+          "activity": "Finals",
+          "owner": "Events team"
+         },
+         {
+          "start": "17:00",
+          "end": "17:30",
+          "activity": "Prize distribution",
+          "owner": "Faculty coordinator"
+         },
+         {
+          "start": "17:30",
+          "end": "18:15",
+          "activity": "Valedictory & closing",
+          "owner": "Organising lead"
+         },
+         {
+          "start": "18:15",
+          "end": "19:45",
+          "activity": "Teardown & cleanup",
+          "owner": "Logistics lead"
+         }
+        ]
+       },
+       "assumptions": [
+        "Single-day event",
+        "Venue available 08:00–20:00",
+        "Lunch served on campus"
+       ],
+       "revision_notes": "Moved Sponsor showcase to 12:30–13:00 (no clash with quiz rounds); shortened valedictory and teardown so everything ends by 19:45."
+      },
+      "checklist": {
+       "deliverable": "checklist",
+       "content": {
+        "items": [
+         {
+          "task": "Get written permission from the college administration",
+          "owner": "Faculty coordinator",
+          "deadline": "T-21 days",
+          "priority": "high"
+         },
+         {
+          "task": "Apply for police and noise permission for the sound system",
+          "owner": "Organising lead",
+          "deadline": "T-14 days",
+          "priority": "high"
+         },
+         {
+          "task": "Book sound and stage vendor and pay the advance",
+          "owner": "Logistics lead",
+          "deadline": "T-14 days",
+          "priority": "high"
+         },
+         {
+          "task": "Open registrations and share QR entry passes",
+          "owner": "Registration lead",
+          "deadline": "T-10 days",
+          "priority": "medium"
+         },
+         {
+          "task": "Sign up sponsors and agree on banner placement",
+          "owner": "Sponsorship lead",
+          "deadline": "T-10 days",
+          "priority": "medium"
+         },
+         {
+          "task": "Recruit and brief 30 volunteers",
+          "owner": "Volunteer lead",
+          "deadline": "T-5 days",
+          "priority": "high"
+         },
+         {
+          "task": "Print passes, signage and certificates",
+          "owner": "Design lead",
+          "deadline": "T-5 days",
+          "priority": "medium"
+         },
+         {
+          "task": "Reconfirm sound, tent and refreshment vendors in writing",
+          "owner": "Logistics lead",
+          "deadline": "T-3 days",
+          "priority": "high"
+         },
+         {
+          "task": "Run a full sound and mic check",
+          "owner": "Technical lead",
+          "deadline": "T-1 days",
+          "priority": "high"
+         },
+         {
+          "task": "Brief security guards on gate flow and crowd control",
+          "owner": "Security lead",
+          "deadline": "T-1 days",
+          "priority": "high"
+         },
+         {
+          "task": "Settle final vendor payments",
+          "owner": "Treasurer",
+          "deadline": "T-0 days",
+          "priority": "high"
+         },
+         {
+          "task": "Clean up venue and dispose of waste",
+          "owner": "Logistics lead",
+          "deadline": "T-0 days",
+          "priority": "medium"
+         },
+         {
+          "task": "Collect sponsor banners",
+          "owner": "Sponsorship lead",
+          "deadline": "T-4 days",
+          "priority": "medium"
+         },
+         {
+          "task": "Arrange a diesel generator as power backup for stage and sound",
+          "owner": "Technical lead",
+          "deadline": "T-5 days",
+          "priority": "high"
+         },
+         {
+          "task": "Set up a first aid desk with kit and an on-call doctor's number",
+          "owner": "Medical volunteer lead",
+          "deadline": "T-3 days",
+          "priority": "high"
+         },
+         {
+          "task": "Decide the rain plan and announce the indoor fallback hall",
+          "owner": "Organising lead",
+          "deadline": "T-1 days",
+          "priority": "medium"
+         }
+        ]
+       },
+       "assumptions": [
+        "Organising committee of ~30 volunteers",
+        "College admin approval takes ~3 weeks"
+       ],
+       "revision_notes": "Assigned the sponsor-banner task; added power backup, first aid desk and rain plan items."
+      }
+     },
+     "history": {
+      "budget": [
+       {
+        "version": 1,
+        "round": 1,
+        "result": {
+         "deliverable": "budget",
+         "content": {
+          "total": 20000,
+          "items": [
+           {
+            "category": "Sound system & mics",
+            "amount": 4500,
+            "reason": "PA system, 2 wireless mics and a technician for 10 hours"
+           },
+           {
+            "category": "Stage, tent & decor",
+            "amount": 3800,
+            "reason": "Basic stage, 2 tents for registration and sponsor desks, banners"
+           },
+           {
+            "category": "Food & refreshments",
+            "amount": 5500,
+            "reason": "Water and snacks for 300 guests, about ₹18 each"
+           },
+           {
+            "category": "Security & crowd control",
+            "amount": 2000,
+            "reason": "2 hired guards plus volunteer vests"
+           },
+           {
+            "category": "Printing & signage",
+            "amount": 1700,
+            "reason": "Passes, posters, directional signs"
+           },
+           {
+            "category": "Prizes & certificates",
+            "amount": 2200,
+            "reason": "Winner prizes for 6 events and participation certificates"
+           },
+           {
+            "category": "Permissions & fees",
+            "amount": 1000,
+            "reason": "Police and noise permissions, college facility fee"
+           },
+           {
+            "category": "Marketing & misc",
+            "amount": 800,
+            "reason": "Social media promotion and small purchases"
+           }
+          ]
+         },
+         "assumptions": [
+          "No sponsor income assumed",
+          "Venue is provided free by the college",
+          "Volunteers are unpaid"
+         ],
+         "revision_notes": "First draft."
+        }
+       },
+       {
+        "version": 2,
+        "round": 2,
+        "result": {
+         "deliverable": "budget",
+         "content": {
+          "total": 20000,
+          "items": [
+           {
+            "category": "Sound system & mics",
+            "amount": 4000,
+            "reason": "PA system, 2 mics, technician; negotiated down by dropping the second speaker stack"
+           },
+           {
+            "category": "Stage, tent & decor",
+            "amount": 3200,
+            "reason": "Basic stage and 2 tents; banners reused from last year"
+           },
+           {
+            "category": "Food & refreshments",
+            "amount": 4300,
+            "reason": "Water plus light snacks for 300 guests, about ₹14 each"
+           },
+           {
+            "category": "Security & crowd control",
+            "amount": 2000,
+            "reason": "2 hired guards plus volunteer vests"
+           },
+           {
+            "category": "Printing & signage",
+            "amount": 1500,
+            "reason": "Passes, posters, directional signs"
+           },
+           {
+            "category": "Prizes & certificates",
+            "amount": 1800,
+            "reason": "Prizes for 6 events and e-certificates"
+           },
+           {
+            "category": "Permissions & fees",
+            "amount": 400,
+            "reason": "Police/noise permission and college facility fee"
+           },
+           {
+            "category": "Generator backup (fuel + rental)",
+            "amount": 800,
+            "reason": "Power backup for stage and sound"
+           },
+           {
+            "category": "First aid & safety kit",
+            "amount": 500,
+            "reason": "First aid kit, ORS, fire extinguisher check"
+           },
+           {
+            "category": "Contingency (7.5%)",
+            "amount": 1500,
+            "reason": "Buffer for no-shows, price changes and rain cover"
+           }
+          ]
+         },
+         "assumptions": [
+          "No sponsor income assumed",
+          "Venue is provided free by the college",
+          "Volunteers are unpaid"
+         ],
+         "revision_notes": "Trimmed sound, stage, food, printing and prizes by ₹1,500 + ₹1,500 contingency so the lines add up to exactly ₹20,000; added generator and first aid lines."
+        }
+       }
+      ],
+      "schedule": [
+       {
+        "version": 1,
+        "round": 1,
+        "result": {
+         "deliverable": "schedule",
+         "content": {
+          "slots": [
+           {
+            "start": "08:00",
+            "end": "09:30",
+            "activity": "Venue setup & sound check",
+            "owner": "Logistics lead"
+           },
+           {
+            "start": "09:30",
+            "end": "10:00",
+            "activity": "Registration & gate opens",
+            "owner": "Registration lead"
+           },
+           {
+            "start": "10:00",
+            "end": "10:45",
+            "activity": "Inauguration & welcome",
+            "owner": "Faculty coordinator"
+           },
+           {
+            "start": "10:45",
+            "end": "12:30",
+            "activity": "Tech quiz & coding rounds",
+            "owner": "Events team"
+           },
+           {
+            "start": "12:00",
+            "end": "13:00",
+            "activity": "Sponsor showcase",
+            "owner": "Sponsorship lead"
+           },
+           {
+            "start": "13:00",
+            "end": "14:00",
+            "activity": "Lunch break",
+            "owner": "Catering lead"
+           },
+           {
+            "start": "14:00",
+            "end": "16:00",
+            "activity": "Cultural performances",
+            "owner": "Cultural head"
+           },
+           {
+            "start": "16:00",
+            "end": "17:00",
+            "activity": "Finals",
+            "owner": "Events team"
+           },
+           {
+            "start": "17:00",
+            "end": "17:30",
+            "activity": "Prize distribution",
+            "owner": "Faculty coordinator"
+           },
+           {
+            "start": "17:30",
+            "end": "18:30",
+            "activity": "Valedictory & closing",
+            "owner": "Organising lead"
+           },
+           {
+            "start": "18:30",
+            "end": "20:30",
+            "activity": "Teardown & cleanup",
+            "owner": "Logistics lead"
+           }
+          ]
+         },
+         "assumptions": [
+          "Single-day event",
+          "Venue available 08:00–20:00",
+          "Lunch served on campus"
+         ],
+         "revision_notes": "First draft."
+        }
+       },
+       {
+        "version": 2,
+        "round": 2,
+        "result": {
+         "deliverable": "schedule",
+         "content": {
+          "slots": [
+           {
+            "start": "08:00",
+            "end": "09:30",
+            "activity": "Venue setup & sound check",
+            "owner": "Logistics lead"
+           },
+           {
+            "start": "09:30",
+            "end": "10:00",
+            "activity": "Registration & gate opens",
+            "owner": "Registration lead"
+           },
+           {
+            "start": "10:00",
+            "end": "10:45",
+            "activity": "Inauguration & welcome",
+            "owner": "Faculty coordinator"
+           },
+           {
+            "start": "10:45",
+            "end": "12:30",
+            "activity": "Tech quiz & coding rounds",
+            "owner": "Events team"
+           },
+           {
+            "start": "12:30",
+            "end": "13:00",
+            "activity": "Sponsor showcase",
+            "owner": "Sponsorship lead"
+           },
+           {
+            "start": "13:00",
+            "end": "14:00",
+            "activity": "Lunch break",
+            "owner": "Catering lead"
+           },
+           {
+            "start": "14:00",
+            "end": "16:00",
+            "activity": "Cultural performances",
+            "owner": "Cultural head"
+           },
+           {
+            "start": "16:00",
+            "end": "17:00",
+            "activity": "Finals",
+            "owner": "Events team"
+           },
+           {
+            "start": "17:00",
+            "end": "17:30",
+            "activity": "Prize distribution",
+            "owner": "Faculty coordinator"
+           },
+           {
+            "start": "17:30",
+            "end": "18:15",
+            "activity": "Valedictory & closing",
+            "owner": "Organising lead"
+           },
+           {
+            "start": "18:15",
+            "end": "19:45",
+            "activity": "Teardown & cleanup",
+            "owner": "Logistics lead"
+           }
+          ]
+         },
+         "assumptions": [
+          "Single-day event",
+          "Venue available 08:00–20:00",
+          "Lunch served on campus"
+         ],
+         "revision_notes": "Moved Sponsor showcase to 12:30–13:00 (no clash with quiz rounds); shortened valedictory and teardown so everything ends by 19:45."
+        }
+       }
+      ],
+      "checklist": [
+       {
+        "version": 1,
+        "round": 1,
+        "result": {
+         "deliverable": "checklist",
+         "content": {
+          "items": [
+           {
+            "task": "Get written permission from the college administration",
+            "owner": "Faculty coordinator",
+            "deadline": "T-21 days",
+            "priority": "high"
+           },
+           {
+            "task": "Apply for police and noise permission for the sound system",
+            "owner": "Organising lead",
+            "deadline": "T-14 days",
+            "priority": "high"
+           },
+           {
+            "task": "Book sound and stage vendor and pay the advance",
+            "owner": "Logistics lead",
+            "deadline": "T-14 days",
+            "priority": "high"
+           },
+           {
+            "task": "Open registrations and share QR entry passes",
+            "owner": "Registration lead",
+            "deadline": "T-10 days",
+            "priority": "medium"
+           },
+           {
+            "task": "Sign up sponsors and agree on banner placement",
+            "owner": "Sponsorship lead",
+            "deadline": "T-10 days",
+            "priority": "medium"
+           },
+           {
+            "task": "Recruit and brief 30 volunteers",
+            "owner": "Volunteer lead",
+            "deadline": "T-5 days",
+            "priority": "high"
+           },
+           {
+            "task": "Print passes, signage and certificates",
+            "owner": "Design lead",
+            "deadline": "T-5 days",
+            "priority": "medium"
+           },
+           {
+            "task": "Reconfirm sound, tent and refreshment vendors in writing",
+            "owner": "Logistics lead",
+            "deadline": "T-3 days",
+            "priority": "high"
+           },
+           {
+            "task": "Run a full sound and mic check",
+            "owner": "Technical lead",
+            "deadline": "T-1 days",
+            "priority": "high"
+           },
+           {
+            "task": "Brief security guards on gate flow and crowd control",
+            "owner": "Security lead",
+            "deadline": "T-1 days",
+            "priority": "high"
+           },
+           {
+            "task": "Settle final vendor payments",
+            "owner": "Treasurer",
+            "deadline": "T-0 days",
+            "priority": "high"
+           },
+           {
+            "task": "Clean up venue and dispose of waste",
+            "owner": "Logistics lead",
+            "deadline": "T-0 days",
+            "priority": "medium"
+           },
+           {
+            "task": "Collect sponsor banners",
+            "owner": "",
+            "deadline": "T-4 days",
+            "priority": "medium"
+           }
+          ]
+         },
+         "assumptions": [
+          "Organising committee of ~30 volunteers",
+          "College admin approval takes ~3 weeks"
+         ],
+         "revision_notes": "First draft."
+        }
+       },
+       {
+        "version": 2,
+        "round": 2,
+        "result": {
+         "deliverable": "checklist",
+         "content": {
+          "items": [
+           {
+            "task": "Get written permission from the college administration",
+            "owner": "Faculty coordinator",
+            "deadline": "T-21 days",
+            "priority": "high"
+           },
+           {
+            "task": "Apply for police and noise permission for the sound system",
+            "owner": "Organising lead",
+            "deadline": "T-14 days",
+            "priority": "high"
+           },
+           {
+            "task": "Book sound and stage vendor and pay the advance",
+            "owner": "Logistics lead",
+            "deadline": "T-14 days",
+            "priority": "high"
+           },
+           {
+            "task": "Open registrations and share QR entry passes",
+            "owner": "Registration lead",
+            "deadline": "T-10 days",
+            "priority": "medium"
+           },
+           {
+            "task": "Sign up sponsors and agree on banner placement",
+            "owner": "Sponsorship lead",
+            "deadline": "T-10 days",
+            "priority": "medium"
+           },
+           {
+            "task": "Recruit and brief 30 volunteers",
+            "owner": "Volunteer lead",
+            "deadline": "T-5 days",
+            "priority": "high"
+           },
+           {
+            "task": "Print passes, signage and certificates",
+            "owner": "Design lead",
+            "deadline": "T-5 days",
+            "priority": "medium"
+           },
+           {
+            "task": "Reconfirm sound, tent and refreshment vendors in writing",
+            "owner": "Logistics lead",
+            "deadline": "T-3 days",
+            "priority": "high"
+           },
+           {
+            "task": "Run a full sound and mic check",
+            "owner": "Technical lead",
+            "deadline": "T-1 days",
+            "priority": "high"
+           },
+           {
+            "task": "Brief security guards on gate flow and crowd control",
+            "owner": "Security lead",
+            "deadline": "T-1 days",
+            "priority": "high"
+           },
+           {
+            "task": "Settle final vendor payments",
+            "owner": "Treasurer",
+            "deadline": "T-0 days",
+            "priority": "high"
+           },
+           {
+            "task": "Clean up venue and dispose of waste",
+            "owner": "Logistics lead",
+            "deadline": "T-0 days",
+            "priority": "medium"
+           },
+           {
+            "task": "Collect sponsor banners",
+            "owner": "Sponsorship lead",
+            "deadline": "T-4 days",
+            "priority": "medium"
+           },
+           {
+            "task": "Arrange a diesel generator as power backup for stage and sound",
+            "owner": "Technical lead",
+            "deadline": "T-5 days",
+            "priority": "high"
+           },
+           {
+            "task": "Set up a first aid desk with kit and an on-call doctor's number",
+            "owner": "Medical volunteer lead",
+            "deadline": "T-3 days",
+            "priority": "high"
+           },
+           {
+            "task": "Decide the rain plan and announce the indoor fallback hall",
+            "owner": "Organising lead",
+            "deadline": "T-1 days",
+            "priority": "medium"
+           }
+          ]
+         },
+         "assumptions": [
+          "Organising committee of ~30 volunteers",
+          "College admin approval takes ~3 weeks"
+         ],
+         "revision_notes": "Assigned the sponsor-banner task; added power backup, first aid desk and rain plan items."
+        }
+       }
+      ]
+     },
+     "reviews": [
+      {
+       "round": 1,
+       "checks": {
+        "passed": false,
+        "failures": [
+         {
+          "id": "budget_sum",
+          "name": "Budget line items add up to the total",
+          "deliverable": "budget",
+          "message": "Line items add up to ₹21,500 but the total is ₹20,000 — over by ₹1,500."
+         },
+         {
+          "id": "budget_contingency",
+          "name": "Contingency of 5–10% is present",
+          "deliverable": "budget",
+          "message": "No contingency line item. Add a 5–10% buffer for surprises."
+         },
+         {
+          "id": "schedule_no_overlap",
+          "name": "No two schedule slots overlap",
+          "deliverable": "schedule",
+          "message": "\"Tech quiz & coding rounds\" (10:45–12:30) overlaps \"Sponsor showcase\" (12:00–13:00)."
+         },
+         {
+          "id": "schedule_in_window",
+          "name": "Schedule ends before the venue window closes",
+          "deliverable": "schedule",
+          "message": "\"Teardown & cleanup\" ends at 20:30, after the venue window closes at 20:00."
+         },
+         {
+          "id": "checklist_complete",
+          "name": "Every checklist item has owner, deadline and priority",
+          "deliverable": "checklist",
+          "message": "\"Collect sponsor banners\" has no owner."
+         },
+         {
+          "id": "checklist_coverage",
+          "name": "Checklist covers permissions, power, first aid, payments, vendors, cleanup",
+          "deliverable": "checklist",
+          "message": "No checklist item covers: power backup, first aid."
+         }
+        ],
+        "results": [
+         {
+          "id": "budget_sum",
+          "name": "Budget line items add up to the total",
+          "deliverable": "budget",
+          "passed": false,
+          "detail": "Line items add up to ₹21,500 but the total is ₹20,000 — over by ₹1,500."
+         },
+         {
+          "id": "budget_matches_input",
+          "name": "Budget total equals the budget you entered",
+          "deliverable": "budget",
+          "passed": true
+         },
+         {
+          "id": "budget_positive",
+          "name": "Every budget amount is positive",
+          "deliverable": "budget",
+          "passed": true
+         },
+         {
+          "id": "budget_contingency",
+          "name": "Contingency of 5–10% is present",
+          "deliverable": "budget",
+          "passed": false,
+          "detail": "No contingency line item. Add a 5–10% buffer for surprises."
+         },
+         {
+          "id": "budget_per_guest",
+          "name": "Cost per guest is realistic for this event type",
+          "deliverable": "budget",
+          "passed": true
+         },
+         {
+          "id": "schedule_valid_times",
+          "name": "Every schedule slot has valid, forward-moving times",
+          "deliverable": "schedule",
+          "passed": true
+         },
+         {
+          "id": "schedule_no_overlap",
+          "name": "No two schedule slots overlap",
+          "deliverable": "schedule",
+          "passed": false,
+          "detail": "\"Tech quiz & coding rounds\" (10:45–12:30) overlaps \"Sponsor showcase\" (12:00–13:00)."
+         },
+         {
+          "id": "schedule_in_window",
+          "name": "Schedule ends before the venue window closes",
+          "deliverable": "schedule",
+          "passed": false,
+          "detail": "\"Teardown & cleanup\" ends at 20:30, after the venue window closes at 20:00."
+         },
+         {
+          "id": "schedule_buffers",
+          "name": "Setup and teardown buffers exist",
+          "deliverable": "schedule",
+          "passed": true
+         },
+         {
+          "id": "schedule_breaks",
+          "name": "Long events include meal or break slots",
+          "deliverable": "schedule",
+          "passed": true
+         },
+         {
+          "id": "checklist_complete",
+          "name": "Every checklist item has owner, deadline and priority",
+          "deliverable": "checklist",
+          "passed": false,
+          "detail": "\"Collect sponsor banners\" has no owner."
+         },
+         {
+          "id": "checklist_deadlines",
+          "name": "Checklist deadlines use the T-minus format",
+          "deliverable": "checklist",
+          "passed": true
+         },
+         {
+          "id": "checklist_coverage",
+          "name": "Checklist covers permissions, power, first aid, payments, vendors, cleanup",
+          "deliverable": "checklist",
+          "passed": false,
+          "detail": "No checklist item covers: power backup, first aid."
+         },
+         {
+          "id": "date_not_past",
+          "name": "Event date is not in the past",
+          "deliverable": "general",
+          "passed": true
+         }
+        ],
+        "total": 14,
+        "passedCount": 8
+       },
+       "review": {
+        "approved": false,
+        "score": 4,
+        "verdict": "Six cracks in the foundation. Nobody is walking into this fest until they're fixed.",
+        "issues": [
+         {
+          "severity": "high",
+          "deliverable": "budget",
+          "where": "Budget › total",
+          "problem": "Line items add up to ₹21,500 but the total is ₹20,000: over by ₹1,500.",
+          "fix": "Cut ₹1,500 across sound, stage, food and prizes so the lines sum to exactly ₹20,000.",
+          "check_id": "budget_sum",
+          "source": "advocate"
+         },
+         {
+          "severity": "high",
+          "deliverable": "budget",
+          "where": "Budget › contingency",
+          "problem": "There is no contingency line. One no-show vendor or a rain-day tent upgrade would blow the budget.",
+          "fix": "Add a 7.5% contingency (₹1,500) and shrink the other lines to fund it.",
+          "check_id": "budget_contingency",
+          "source": "advocate"
+         },
+         {
+          "severity": "high",
+          "deliverable": "schedule",
+          "where": "Schedule › 12:00 Sponsor showcase",
+          "problem": "Sponsor showcase (12:00–13:00) overlaps the Tech quiz & coding rounds (10:45–12:30). Sponsors would be talking to an empty room.",
+          "fix": "Move the showcase to 12:30–13:00, right before lunch when the crowd is largest.",
+          "check_id": "schedule_no_overlap",
+          "source": "advocate"
+         },
+         {
+          "severity": "high",
+          "deliverable": "schedule",
+          "where": "Schedule › Teardown & cleanup",
+          "problem": "Teardown runs to 20:30 but the venue window closes at 20:00 — you'd be fined or locked out.",
+          "fix": "Shorten valedictory and teardown so everything finishes by 19:45.",
+          "check_id": "schedule_in_window",
+          "source": "advocate"
+         },
+         {
+          "severity": "high",
+          "deliverable": "checklist",
+          "where": "Checklist › safety coverage",
+          "problem": "No item covers power backup or first aid. For 300 people outdoors, one power cut or fainting case becomes a crisis.",
+          "fix": "Add a generator/power backup item and a first aid desk item with owners and deadlines.",
+          "check_id": "checklist_coverage",
+          "source": "advocate"
+         },
+         {
+          "severity": "medium",
+          "deliverable": "checklist",
+          "where": "Checklist › Collect sponsor banners",
+          "problem": "This task has no owner, so nobody will do it.",
+          "fix": "Assign the Sponsorship lead.",
+          "check_id": "checklist_complete",
+          "source": "advocate"
+         }
+        ],
+        "risks": [
+         "Outdoor stage is exposed to rain",
+         "Single entry gate may bottleneck 300 people at 09:30"
+        ]
+       }
+      },
+      {
+       "round": 2,
+       "checks": {
+        "passed": true,
+        "failures": [],
+        "results": [
+         {
+          "id": "budget_sum",
+          "name": "Budget line items add up to the total",
+          "deliverable": "budget",
+          "passed": true
+         },
+         {
+          "id": "budget_matches_input",
+          "name": "Budget total equals the budget you entered",
+          "deliverable": "budget",
+          "passed": true
+         },
+         {
+          "id": "budget_positive",
+          "name": "Every budget amount is positive",
+          "deliverable": "budget",
+          "passed": true
+         },
+         {
+          "id": "budget_contingency",
+          "name": "Contingency of 5–10% is present",
+          "deliverable": "budget",
+          "passed": true
+         },
+         {
+          "id": "budget_per_guest",
+          "name": "Cost per guest is realistic for this event type",
+          "deliverable": "budget",
+          "passed": true
+         },
+         {
+          "id": "schedule_valid_times",
+          "name": "Every schedule slot has valid, forward-moving times",
+          "deliverable": "schedule",
+          "passed": true
+         },
+         {
+          "id": "schedule_no_overlap",
+          "name": "No two schedule slots overlap",
+          "deliverable": "schedule",
+          "passed": true
+         },
+         {
+          "id": "schedule_in_window",
+          "name": "Schedule ends before the venue window closes",
+          "deliverable": "schedule",
+          "passed": true
+         },
+         {
+          "id": "schedule_buffers",
+          "name": "Setup and teardown buffers exist",
+          "deliverable": "schedule",
+          "passed": true
+         },
+         {
+          "id": "schedule_breaks",
+          "name": "Long events include meal or break slots",
+          "deliverable": "schedule",
+          "passed": true
+         },
+         {
+          "id": "checklist_complete",
+          "name": "Every checklist item has owner, deadline and priority",
+          "deliverable": "checklist",
+          "passed": true
+         },
+         {
+          "id": "checklist_deadlines",
+          "name": "Checklist deadlines use the T-minus format",
+          "deliverable": "checklist",
+          "passed": true
+         },
+         {
+          "id": "checklist_coverage",
+          "name": "Checklist covers permissions, power, first aid, payments, vendors, cleanup",
+          "deliverable": "checklist",
+          "passed": true
+         },
+         {
+          "id": "date_not_past",
+          "name": "Event date is not in the past",
+          "deliverable": "general",
+          "passed": true
+         }
+        ],
+        "total": 14,
+        "passedCount": 14
+       },
+       "review": {
+        "approved": true,
+        "score": 9,
+        "verdict": "I came to break it and, annoyingly, it holds up. Approved.",
+        "issues": [],
+        "risks": [
+         "Food is only ~₹14 per head: keep it to water and light snacks and enforce the cap",
+         "Noise permission is the single point of failure: confirm it in writing by T-7 days",
+         "If sponsors pull out, prizes (₹1,800) are the first line to trim, not safety"
+        ]
+       }
+      }
+     ],
+     "stats": {
+      "score": 9,
+      "rounds": 2,
+      "issuesFixed": 6,
+      "checksPassed": 14,
+      "checksTotal": 14,
+      "approved": true
+     },
+     "remainingRisks": [
+      "Food is only ~₹14 per head: keep it to water and light snacks and enforce the cap",
+      "Noise permission is the single point of failure: confirm it in writing by T-7 days",
+      "If sponsors pull out, prizes (₹1,800) are the first line to trim, not safety"
+     ]
+    }
+   }
+  }
+ ]
+}
